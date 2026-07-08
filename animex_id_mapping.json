@@ -1,55 +1,55 @@
 [
   {
     "tmdb_id": 46260,
-    "animex_id": "oe7a3",
+    "anime_api_id": "hunter-x-hunter-2011-kr5xd"
     "title": "Naruto",
     "anilist_id": 20
   },
   {
     "tmdb_id": 30983,
-    "animex_id": "d6jqu",
+    "anime_api_id": "rurouni-kenshin-d6jqu",
     "title": "Rurouni Kenshin",
     "anilist_id": 45
   },
   {
     "tmdb_id": 1429,
-    "animex_id": "2jqd0",
+    "anime_api_id": "attack-on-titan-2jqd0",
     "title": "Attack on Titan",
     "anilist_id": 16498
   },
   {
     "tmdb_id": 31910,
-    "animex_id": "c20p8",
+    "anime_api_id": "naruto-shippuden-c20p8",
     "title": "Naruto Shippuden",
     "anilist_id": 1735
   },
   {
     "tmdb_id": 70881,
-    "animex_id": "zzeyi",
-    "title": "Boruto: Naruto Next Generations",
+    "anime_api_id": "zzeyi",
+    "title": "boruto-naruto-next-generations-zzeyi",
     "anilist_id": 97938
   },
   {
     "tmdb_id": 13916,
-    "animex_id": "eihql",
+    "anime_api_id": "death-note-eihql",
     "title": "Death Note",
     "anilist_id": 1535
   },
   {
     "tmdb_id": 30984,
-    "animex_id": "s2dnk",
+    "anime_api_id": "bleach-s2dnk",
     "title": "Bleach",
     "anilist_id": 269
   },
   {
     "tmdb_id": 37854,
-    "animex_id": "p8k27",
+    "anime_api_id": "one-piece-p8k27",
     "title": "One Piece",
     "anilist_id": 21
   },
   {
     "tmdb_id": 46298,
-    "animex_id": "kr5xd",
+    "anime_api_id": "hunter-x-hunter-2011-kr5xd",
     "title": "Hunter x Hunter (2011)",
     "anilist_id": 11061
   }
